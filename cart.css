@@ -1,0 +1,136 @@
+
+        :root { 
+            --nav-dark: #0b1522; 
+            --accent: #007aff;
+        }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            margin: 0; background: #fff; 
+            color: #333; 
+        }
+        .wrapper { max-width: 1100px;
+         margin: 50px auto; 
+         padding: 0 20px; 
+         min-height: 60vh; 
+        }
+        h1 { font-weight: 700; 
+            letter-spacing: -1px; 
+            margin-bottom: 30px; 
+            border-left: 5px solid #000; 
+            padding-left: 15px; 
+        }
+        table { width: 100%; 
+            border-collapse: collapse;
+         }
+        th { 
+            text-align: left;
+             padding: 15px; 
+             color: #888; 
+             font-size: 13px; 
+             text-transform: uppercase; 
+             border-bottom: 2px solid #f0f0f0; 
+            }
+        td { 
+            padding: 20px 15px; 
+            border-bottom: 1px solid #f0f0f0;
+         }
+        .product-link { 
+            text-decoration: none;
+            color: inherit; display: flex;
+            align-items: center; 
+            gap: 20px; transition: 0.2s;
+         }
+        .product-link:hover { 
+            color: var(--accent);
+         }
+        .img-thumb { 
+            width: 80px; height: 80px;
+             object-fit: contain; 
+             background: #f9f9f9; 
+             border-radius: 8px; 
+             border: 1px solid #eee; 
+            }
+        .qty-box { 
+            display: flex; 
+            align-items: center; 
+            border: 1px solid #ddd;
+             border-radius: 6px; width: fit-content; 
+             overflow: hidden; 
+            }
+        .qty-box button { 
+            padding: 5px 15px; 
+            border: none; background: #f9f9f9; 
+            cursor: pointer; 
+            transition: 0.2s; 
+        }
+        .qty-box button:hover { 
+            background: #eee; 
+        }
+        .qty-box.disabled { 
+            opacity: 0.5; 
+            pointer-events: none; 
+            background: #eee; 
+        }
+        .qty-box span { 
+            padding: 0 15px; 
+            font-weight: 600; 
+            min-width: 30px; 
+            text-align: center; 
+            border-left: 1px solid #ddd; 
+            border-right: 1px solid #ddd;
+         }
+        .btn-remove { 
+            color: #ff3b30; 
+            text-decoration: none; 
+            font-size: 18px; 
+            transition: 0.2s;
+             border:none; 
+             background:none; 
+             cursor:pointer; 
+            }
+        .group-header-row td { 
+            padding: 15px; 
+            background: #f8f9fa; 
+            border-bottom: 2px solid #eee;
+         }
+        .group-tag { 
+            font-weight: 800;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px; 
+            display: flex; 
+            align-items: center; 
+            gap: 10px; 
+        }
+        .tag-custom { 
+            color: var(--accent);
+         }
+        .tag-individual { 
+            color: #555;
+         }
+        .footer-bar { 
+            margin-top: 40px; 
+            border-top: 2px solid #000; 
+            padding-top: 30px; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: flex-end; 
+        }
+        .total-text { 
+            font-size: 28px; 
+            font-weight: 700; 
+            margin-bottom: 20px; 
+        }
+        .btn-checkout { 
+            background: #000; 
+            color: #fff; 
+            padding: 18px 60px; 
+            border: none; 
+            text-decoration: none; 
+            font-weight: 700; 
+            border-radius: 8px; 
+            transition: 0.3s; 
+            cursor: pointer; 
+            font-size: 16px; 
+        }
+    

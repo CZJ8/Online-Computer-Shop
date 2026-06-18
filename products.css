@@ -1,0 +1,221 @@
+.product-page-body { 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #f8f9fa; 
+}
+
+.prod-category-nav { 
+    background-color: #fff; 
+    border-bottom: 1px solid #eee; 
+    width: 100%; 
+    position: sticky; 
+    top: 0; 
+    z-index: 100; 
+}
+
+.prod-nav-wrapper { 
+    display: flex; 
+    justify-content: center; 
+    max-width: 1400px; 
+    margin: 0 auto; 
+}
+
+.prod-nav-link { 
+    display: block; 
+    padding: 18px 25px; 
+    text-decoration: none; 
+    color: #444; 
+    font-size: 0.8rem; 
+    font-weight: 700; 
+    text-transform: uppercase; 
+    transition: 0.3s; 
+    border-bottom: 3px solid transparent; 
+}
+
+.prod-nav-link.active { 
+    border-bottom: 3px solid #007bff; 
+    color: #007bff; 
+}
+
+.prod-filter-bar { 
+    background: #fff; 
+    padding: 15px 0; 
+    border-bottom: 1px solid #eee; 
+    margin-bottom: 30px; 
+}
+
+.prod-filter-container { 
+    max-width: 1400px; 
+    margin: 0 auto; 
+    padding: 0 5%; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+}
+
+.brand-list-horizontal { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+    list-style: none; 
+    margin: 0; 
+    padding: 0; 
+}
+
+.brand-item a { 
+    text-decoration: none; 
+    color: #555; 
+    font-size: 0.85rem; 
+    padding: 6px 15px; 
+    border: 1px solid #ddd; 
+    border-radius: 20px; 
+    transition: 0.2s; 
+    display: inline-block; 
+}
+
+.brand-item a.active { 
+    background-color: #007bff; 
+    color: #fff; 
+    border-color: #007bff; 
+}
+
+.price-filter-form { 
+    display: flex; 
+    flex-wrap: wrap; 
+    align-items: center; 
+    gap: 15px; 
+    border-top: 1px dashed #eee; 
+    padding-top: 15px; 
+}
+
+.price-input-group { 
+    display: flex; 
+    align-items: center; 
+    gap: 5px; 
+}
+
+.price-input-group input { 
+    width: 100px; 
+    padding: 6px 10px; 
+    border: 1px solid #ddd; 
+    border-radius: 6px; 
+    font-size: 0.9rem; 
+}
+
+.filter-submit-btn { 
+    background-color: #007bff; 
+    color: #fff; 
+    border: none; 
+    padding: 6px 18px; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    font-size: 0.85rem; 
+    font-weight: 600; 
+    transition: 0.2s; 
+}
+
+.filter-submit-btn:hover { 
+    background-color: #0056b3; 
+}
+
+.sort-select-group { 
+    margin-left: auto; 
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+}
+
+.sort-select { 
+    padding: 6px 10px; 
+    border: 1px solid #ddd; 
+    border-radius: 6px; 
+    font-size: 0.9rem; 
+    background-color: #fff; 
+    color: #333; 
+}
+
+.prod-main-container { 
+    padding: 0 5% 40px 5%; 
+}
+
+.prod-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 30px; 
+    max-width: 1400px; 
+    margin: 0 auto; 
+}
+
+
+.prod-card { 
+    background: #fff; 
+    border-radius: 12px; 
+    border: 1px solid #eaeaea; 
+    overflow: hidden; 
+    display: flex; 
+    flex-direction: column; 
+    transition: 0.3s; 
+}
+
+.prod-image-box { 
+    height: 250px; 
+    padding: 25px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+
+.prod-image-box img { 
+    max-width: 100%; 
+    max-height: 100%; 
+    object-fit: contain; 
+}
+
+.prod-info { 
+    padding: 20px; 
+    flex-grow: 1; 
+    border-top: 1px solid #f9f9f9; 
+}
+
+.prod-brand-tag { 
+    font-size: 0.7rem; 
+    color: #007bff; 
+    font-weight: bold; 
+    text-transform: uppercase; 
+}
+
+.prod-name { 
+    font-size: 1rem; 
+    font-weight: 600; 
+    color: #333; 
+    margin: 10px 0; 
+    height: 2.8em; 
+    overflow: hidden; 
+}
+
+.prod-price { 
+    font-size: 1.25rem; 
+    font-weight: 800; 
+    color: #111; 
+}
+
+.prod-btn { 
+    display: block; 
+    width: 100%; 
+    background: #1a1a1a; 
+    color: #fff; 
+    text-decoration: none; 
+    text-align: center; 
+    padding: 12px; 
+    border-radius: 8px; 
+    margin-top: 15px; 
+    font-weight: 600; 
+}
+
+.prod-btn:hover { 
+    background-color: #2563eb; 
+    box-shadow: 0 8px 15px rgba(37, 99, 235, 0.25);
+    transform: translateY(-2px); 
+    color: #ffffff;
+}

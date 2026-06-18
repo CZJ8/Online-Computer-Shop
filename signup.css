@@ -1,0 +1,151 @@
+
+body {
+    background: #ffffff !important; 
+    background-color: #ffffff !important;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background-color: #ffffff; 
+    text-align: center;
+    padding-top: 50px;
+}
+
+.container h2 {
+    color: #000000 !important; 
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666 !important;
+}
+
+.required-notice {
+    color: red !important;
+}
+
+
+.register_form {
+    background-color: #ffffff;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+
+.register_form > div {
+    display: flex;
+    flex-direction: column-reverse; 
+    width: 100%;                  
+    margin-bottom: 20px;
+    text-align: left;
+    position: relative;          
+    box-sizing: border-box;
+}
+
+
+.register_form > div:nth-child(5), 
+.register_form > div:nth-child(7) {
+    width: 48% !important;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cccccc !important; 
+    border-radius: 4px;
+    box-sizing: border-box;
+    color: #000;
+    font-size: 14px;
+}
+
+
+.password, .confirm_password {
+    padding-right: 40px !important;
+}
+
+label {
+    color: #333 !important;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.register_form br {
+    display: none;
+}
+
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    bottom: 12px; 
+    cursor: pointer;
+    color: #666;
+    z-index: 10;
+    font-size: 16px;
+    padding: 4px;
+}
+
+
+#submit {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 15px 60px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    display: block;
+    margin: 30px auto 10px auto; 
+    font-size: 15px;
+}
+
+
+.login-redirect-wrapper {
+    width: 100% !important;
+    display: flex !important;            
+    justify-content: center !important;   
+    align-items: center !important;
+    margin-top: 15px !important;         
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    clear: both;
+}
+
+.login-redirect-wrapper a {
+    color: #666666; 
+    text-decoration: none; 
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    transition: color 0.2s ease;
+    display: inline-block;
+    text-align: center !important;
+}
+
+.login-redirect-wrapper a:hover {
+    color: #000000; 
+}
+
+
+@media (max-width: 600px) {
+    .register_form {
+        padding: 10px 20px;
+    }
+    .register_form > div:nth-child(5), 
+    .register_form > div:nth-child(7) {
+        width: 100% !important;
+    }
+}
